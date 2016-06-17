@@ -20,3 +20,20 @@ git clone https://github.com/ntustm/cml-openflow.git
 ##   5. Contact
 ##   Appx.I  File Tree
 ##   Appx.II  
+openflow-cml
+|
++------ hw
+|
++------ lib/hw
+|        |
+|        +---- std (modules from NetFPGA-CML base code)
+|        |
+|        +---- contrib (modules from ours and third-party)
+|
++------ nf1_cml (script executing download to board)
+|
++------ bitfiles (temporary stored ready-to-download bitfiles)
+|
++------ sw (contains pcie driver)
+|
++------ Makefile (make hw/download)
